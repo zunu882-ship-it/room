@@ -1,0 +1,8 @@
+{
+  "name": "Remix  ClipForge",
+  "description": "AI Shorts studio that converts YouTube videos and uploaded MP4s into 9:16 blur-fill Reels and Shorts with synced YouTube preview, audio, and burned-in word-by-word captions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
